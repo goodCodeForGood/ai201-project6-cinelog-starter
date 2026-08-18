@@ -78,3 +78,7 @@ As I continued the rebase, I later did not face any further conflicts in my term
 ## PR Description
 
 <!-- Written at the end — feature overview, design decisions, manual testing steps -->
+
+## Commit History Screenshot
+
+![Final commit history](git-log.png)
